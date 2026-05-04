@@ -20,7 +20,7 @@ Everything works **offline first**, with optional cloud sync via Firebase.
 
 | Compress | Export | Profile |
 |:--------:|:------:|:-------:|
-| ![Compress](screenshots/Compression.jpg) | ![Export](screenshots/Exporting.jpg) | ![Profile](screenshots/profile.jpg) |
+| ![Compress](screenshots/Compression.jpg) | ![Export](screenshots/Exporting.jpg) | ![Profile](screenshots/Profile.jpg) |
 
 | Settings |
 |:--------:|
