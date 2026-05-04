@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "478383570715",
+    "project_id": "smartscan-b5837",
+    "storage_bucket": "smartscan-b5837.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:478383570715:android:9a5ff3a57df2b7d217ddbe",
+        "android_client_info": {
+          "package_name": "com.example.smart_scan_project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "478383570715-ppqbr4cbd1e30roh0us12d9bipu2msk4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.smart_scan_project",
+            "certificate_hash": "f4fbff88bb793d2bd23698249e4b51173b515772"
+          }
+        },
+        {
+          "client_id": "478383570715-t0ove5hbaqjo4gtu1v1nvtjh73366nl0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMFs8A5lDJIQ-H5ylgS1FNzlMUrm-l9_w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "478383570715-t0ove5hbaqjo4gtu1v1nvtjh73366nl0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

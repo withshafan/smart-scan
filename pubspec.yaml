@@ -1,0 +1,79 @@
+name: smart_scan_project
+description: "SmartScan: Document Scanner & Data Extractor"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+
+  flutter:
+    sdk: flutter
+
+  # Google ML Kit for on-device OCR and document scanning
+  google_mlkit_document_scanner: ^0.3.0
+  google_mlkit_text_recognition: ^0.14.0
+
+  # Firebase for auth, cloud storage, and sync
+  firebase_core: ^3.14.0
+  firebase_auth: ^5.5.0
+  cloud_firestore: ^5.6.0
+  firebase_storage: ^12.4.0
+
+  # Local SQLite database
+  sqflite: ^2.4.2
+  path_provider: ^2.1.5
+
+  # PDF and Excel generation
+  pdf: ^3.11.2
+  excel: ^4.0.6
+
+  # Word document generation (manual xml + archive for .docx)
+  xml: ^6.5.0
+  archive: ^3.6.1
+
+  # Camera access
+  camera: ^0.11.1
+
+  # State management
+  provider: ^6.1.2
+
+  # File sharing and permissions
+  share_plus: ^10.1.4
+  permission_handler: ^11.3.1
+
+  # Image picking from gallery
+  image_picker: ^1.1.2
+
+  # Internationalization (date/number formatting)
+  intl: ^0.20.2
+
+  # Google Sign-In
+  google_sign_in: ^6.2.2
+
+  # Material design icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1   # <-- added for app icon generation
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/fonts/
+    - assets/icons/
+
+# Icon generation configuration
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
+  adaptive_icon_background: "#6C63FF"
+  adaptive_icon_foreground: "assets/icon.png"
