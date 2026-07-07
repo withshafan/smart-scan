@@ -4,12 +4,6 @@ A **Flutter mobile app** that turns your phone into a full document processing t
 Point the camera at any paper, receipt, or note – SmartScan extracts the text using **on‑device ML Kit**, lets you organize everything into categories, and exports the result as PDF, JPG, PNG, or JPEG.  
 Everything works **offline first**, with optional cloud sync via Firebase.
 
-<div align="center">
-  <a href="https://drive.google.com/file/d/11Yw-QP1lZWMWOOPNw1ivtA81OcKOpHgd/view?usp=sharing">
-    <img src="https://img.shields.io/badge/⬇%20Download%20APK-92.8%20MB-brightgreen?style=for-the-badge" alt="Download APK">
-  </a>
-</div>
-
 ---
 
 ## 📸 Screenshots
@@ -21,6 +15,7 @@ Everything works **offline first**, with optional cloud sync via Firebase.
 | Compress | Export | Profile |
 |:--------:|:------:|:-------:|
 | ![Compress](screenshots/Compression.jpg) | ![Export](screenshots/Exporting.jpg) | ![Profile](screenshots/Profile.jpg) |
+
 
 ---
 
